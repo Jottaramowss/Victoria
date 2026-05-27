@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Para Victoria 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Partículas de fundo -->
+  <div id="particles"></div>
+
+  <!-- Corações flutuantes -->
+  <div id="hearts-container"></div>
+
+  <!-- TELA 1 - Abertura -->
+  <section class="screen active" id="screen-1">
+    <div class="envelope-wrapper">
+      <div class="envelope" id="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-body">
+          <div class="envelope-letter">
+            <span class="letter-icon">💌</span>
+          </div>
+        </div>
+      </div>
+      <p class="envelope-hint">Clique para abrir</p>
+    </div>
+  </section>
+
+  <!-- TELA 2 - Introdução -->
+  <section class="screen" id="screen-2">
+    <div class="content-card">
+      <div class="sparkle-top">✨</div>
+      <h1 class="title-main">Para você,</h1>
+      <h2 class="title-name">Victoria</h2>
+      <p class="subtitle-text">Uma mensagem que saiu do coração...</p>
+      <div class="gta-badge">
+        <span class="badge-icon">🎮</span>
+        <span class="badge-text">GTA RP • Onde tudo começou</span>
+      </div>
+      <button class="btn-next" onclick="goToScreen(3)">Continuar 💕</button>
+    </div>
+  </section>
+
+  <!-- TELA 3 - História -->
+  <section class="screen" id="screen-3">
+    <div class="content-card story-card">
+      <div class="story-icon">🌆</div>
+      <h3 class="card-title">Como foi que aconteceu...</h3>
+      <p class="story-text">
+        Em meio a ruas virtuais, perseguições e personagens fictícios, 
+        <span class="highlight">aconteceu algo muito real.</span>
+      </p>
+      <p class="story-text">
+        Te encontrei no GTA RP e, sem avisar, você foi tomando um espaço 
+        que eu nem sabia que existia dentro de mim.
+      </p>
+      <p class="story-text italic">
+        "Não esperava me apaixonar dentro de um jogo... 
+        mas me apaixonei por uma pessoa de verdade."
+      </p>
+      <button class="btn-next" onclick="goToScreen(4)">E aí? 🥺</button>
+    </div>
+  </section>
+
+  <!-- TELA 4 - O que eu amo nela -->
+  <section class="screen" id="screen-4">
+    <div class="content-card">
+      <h3 class="card-title">O que eu mais gosto em você</h3>
+      <div class="traits-grid">
+        <div class="trait-item" style="--delay: 0.1s">
+          <span class="trait-icon">🌸</span>
+          <span class="trait-text">Do seu jeito grundetinho gostoso</span>
+        </div>
+        <div class="trait-item" style="--delay: 0.2s">
+          <span class="trait-icon">😄</span>
+          <span class="trait-text">Da sua energia única</span>
+        </div>
+        <div class="trait-item" style="--delay: 0.3s">
+          <span class="trait-icon">💬</span>
+          <span class="trait-text">De cada conversa contigo</span>
+        </div>
+        <div class="trait-item" style="--delay: 0.4s">
+          <span class="trait-icon">✨</span>
+          <span class="trait-text">De como você me faz sentir</span>
+        </div>
+        <div class="trait-item" style="--delay: 0.5s">
+          <span class="trait-icon">🎮</span>
+          <span class="trait-text">De dividir o GTA com você</span>
+        </div>
+        <div class="trait-item" style="--delay: 0.6s">
+          <span class="trait-icon">💕</span>
+          <span class="trait-text">De tudo que você é</span>
+        </div>
+      </div>
+      <button class="btn-next" onclick="goToScreen(5)">Mas espera... 💗</button>
+    </div>
+  </section>
+
+  <!-- TELA 5 - O PEDIDO PRINCIPAL -->
+  <section class="screen" id="screen-5">
+    <div class="proposal-wrapper">
+      <div class="ring-animation">
+        <div class="ring-outer"></div>
+        <div class="ring-inner">💍</div>
+      </div>
+      <h2 class="proposal-text">
+        Victoria,<br/>
+        <span class="proposal-question">você quer ser minha namorada?</span>
+      </h2>
+      <p class="proposal-subtext">
+        Do pixel ao coração real... você já é especial demais pra mim.
+      </p>
+      <div class="buttons-proposal">
+        <button class="btn-yes" id="btn-yes" onclick="sayYes()">
+          💖 Sim, eu quero!
+        </button>
+        <button class="btn-no" id="btn-no" onmouseover="runAway(this)" ontouchstart="runAway(this)">
+          Não...
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TELA 6 - Celebração -->
+  <section class="screen" id="screen-6">
+    <div class="celebration-wrapper">
+      <div class="big-heart">💗</div>
+      <h1 class="celebration-title">Ela disse SIM!</h1>
+      <p class="celebration-sub">Victoria, você acabou de fazer alguém muito feliz 🥹</p>
+      <div class="final-message">
+        <p>Prometo cuidar de você,<br/>
+        te fazer rir, estar ao seu lado<br/>
+        — dentro e fora do GTA. 💕</p>
+      </div>
+      <div class="signature">com todo meu amor 🌸</div>
+      <div id="confetti-area"></div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
